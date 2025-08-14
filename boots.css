@@ -1,0 +1,151 @@
+.nav-link{
+    margin-left: 200px;
+    width: 100%;
+}
+.box{
+    width: 100%;
+    height: 710px;
+    background-image:url(img5.jpg) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.class1{
+font-size: 40px;
+font-weight: bolder;
+margin-left: 28%;
+color: white;
+}
+.class2{
+font-size: 20px;
+margin-left: 36%;
+color: white
+}
+.class3{
+width: 180px;
+height: 40px;
+background-color: yellow;
+color: black;
+border: yellow;
+margin-left: 43%;
+}
+.condainer{
+    display: flex;
+    margin: auto;
+}
+.box1{
+    width: 30%;
+    height: 400px;
+    background-image: url(img6.webp);
+    margin-left: 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box2{
+    width: 30%;
+    height: 300px;
+   background-image:url(img7.webp) ;
+    margin-left: 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box3{
+    width: 30%;
+    height: 600px;
+   background-image:url(img8.jpg) ;
+    margin-left: 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.add1{
+width: 30%;
+height: 100px;
+margin-left: 30px;
+margin-top: -200px;
+}
+.add2{
+width: 30%;
+height: 100px;
+margin-left: 30px;
+margin-top: -300px;
+}
+.add3{
+width: 30%;
+height: 100px;
+margin-left: 30px;
+}
+.class5{
+    font-size: 30px;
+    font-weight: 900;
+}
+.class8{
+    font-size: 30px;
+    font-weight: 900;
+}
+.class11{
+    font-size: 30px;
+    font-weight: 900;
+}
+.box4{
+    width: 35%;
+    height: 50px;
+    border: 1px black;
+}
+.class17{
+margin-left: 38%;
+}
+.class18{
+margin-left: 38%;
+width: 350px;
+height: 50px;
+border-radius: 10px;
+}
+.class19{
+margin-left: 38%;
+
+}
+.class20{
+margin-left: 38%;
+width: 350px;
+height: 50px;
+border-radius: 10px;
+}
+.class21{
+    margin-left: 38%;
+}
+.class22{
+margin-left: 38%;
+width: 350px;
+height: 90px;
+border-radius: 10px;
+}
+.class23{
+margin-left: 38%;
+width: 350px;
+height: 40px;
+background-color: yellow;
+border-radius: 10px;
+}
+.class4{
+    margin-left: 45%;
+    font-size: 30px;
+    font-weight: 700;
+}
+.class14{
+    margin-left: 45%;
+    font-size: 30px;
+    font-weight: 700;
+}
+.class15{
+    margin-left: 270px;
+    font-size: 20px;
+}
+.class16{
+    margin-left: 45%;
+    font-size: 30px;
+    font-weight: 700;
+}
+
